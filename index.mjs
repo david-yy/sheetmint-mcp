@@ -149,7 +149,7 @@ async function handleRequest(req) {
       result: {
         protocolVersion: "2024-11-05",
         capabilities: { tools: {} },
-        serverInfo: { name: "sheetmint-mcp", version: "1.0.0" },
+        serverInfo: { name: "sheetmint-mcp", version: "1.0.1" },
       },
     });
   }

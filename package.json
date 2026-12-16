@@ -1,6 +1,7 @@
 {
   "name": "sheetmint-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mcpName": "io.github.david-yy/sheetmint-mcp",
   "description": "Zero-dependency MCP server for SheetMint: extract Bank Statements, Invoices, Bills of Lading & PDF tables into math-reconciled Excel (.xlsx), 3-column Accounting CSV, JSON, and Markdown.",
   "type": "module",
   "bin": {
@@ -10,8 +11,13 @@
     "index.mjs",
     "README.md",
     "LICENSE",
-    "smithery.yaml"
+    "smithery.yaml",
+    "server.json"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/david-yy/sheetmint-mcp.git"
+  },
   "homepage": "https://sheetmint-app-jcrixttzxa-uc.a.run.app",
   "engines": {
     "node": ">=20.0.0"

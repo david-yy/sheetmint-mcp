@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.david-yy/sheetmint-mcp",
+  "description": "Convert bank statements, invoices & PDFs into math-reconciled Excel (.xlsx), CSV & Markdown.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/david-yy/sheetmint-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://sheetmint-app-jcrixttzxa-uc.a.run.app",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "sheetmint-mcp",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "description": "Optional SheetMint API key (sm_live_...) for paid plans; omit for 3 free pages/day.",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true,
+          "name": "SHEETMINT_API_KEY"
+        }
+      ]
+    }
+  ]
+}
