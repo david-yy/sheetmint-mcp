@@ -1,5 +1,10 @@
 # sheetmint-mcp
 
+[![npm version](https://img.shields.io/npm/v/sheetmint-mcp)](https://www.npmjs.com/package/sheetmint-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.david--yy%2Fsheetmint--mcp-090E1A)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.david-yy%2Fsheetmint-mcp/versions/latest)
+[![david-yy/sheetmint-mcp MCP server](https://glama.ai/mcp/servers/david-yy/sheetmint-mcp/badges/score.svg)](https://glama.ai/mcp/servers/david-yy/sheetmint-mcp)
+
 **Zero-dependency MCP server** that gives AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, Antigravity) direct tools to convert **Bank Statements, Invoices, Receipts, Bills of Lading, and PDF tables** into **mathematically reconciled Excel (`.xlsx`), 3-column Accounting CSV, Strict JSON, and clean Markdown**.
 
 - **Works out-of-the-box (Free Trial)**: Includes **3 free pages/day** (max 2 pages/PDF) with zero API key setup.
@@ -67,6 +72,16 @@ claude mcp add sheetmint -- npx -y sheetmint-mcp
 - *"Use `extract_bank_statement` on `./december_statement.pdf`, verify that it reconciles, and save the formatted workbook to `./december_reconciled.xlsx`."*
 - *"Parse all line items and check the tax math on `./vendor_invoice.pdf` using `extract_invoice_or_receipt`."*
 - *"Convert `./quarterly_report.pdf` into clean Markdown with `convert_pdf_to_markdown`."*
+
+---
+
+## Glama MCP Server Listing
+
+View our server page on Glama: **[glama.ai/mcp/servers/david-yy/sheetmint-mcp](https://glama.ai/mcp/servers/david-yy/sheetmint-mcp)**
+
+On Glama you can:
+- Browse the server's 5 tools and inspect its quality score
+- Test the server online using Glama's [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
