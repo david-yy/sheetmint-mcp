@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      SHEETMINT_API_KEY:
+        type: string
+        title: SheetMint API Key (optional)
+        description: Optional sm_live_... API key for 150-1,500 page plans. Leave empty to use the free 3 pages/day tier.
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "sheetmint-mcp"],
+      env: config.SHEETMINT_API_KEY ? { SHEETMINT_API_KEY: config.SHEETMINT_API_KEY } : {}
+    })
